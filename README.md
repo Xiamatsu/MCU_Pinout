@@ -32,3 +32,9 @@ $\Large\textbf{\color{orange}Quick Reference}$
 ### -- CW32L010 --
 
 ![CW32L010F8P6](./PinOut/CW32L010F8P6_tssop20.svg)
+
+### -- N32G430 --
+
+![N32G430F8S7](./PinOutPdf/n32g430f8s7-tssop20.pdf)
+
+![N32G430K8L7](./PinOutPdf/n32g430k8l7-lqfp32.pdf)
