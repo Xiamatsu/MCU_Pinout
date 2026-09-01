@@ -35,6 +35,6 @@ $\Large\textbf{\color{orange}Quick Reference}$
 
 ### -- N32G430 --
 
-![N32G430F8S7](./PinOutPdf/n32g430f8s7-tssop20.pdf)
+[N32G430F8S7](./PinOutPdf/n32g430f8s7-tssop20.pdf)
 
-![N32G430K8L7](./PinOutPdf/n32g430k8l7-lqfp32.pdf)
+[N32G430K8L7](./PinOutPdf/n32g430k8l7-lqfp32.pdf)
