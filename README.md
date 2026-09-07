@@ -1,9 +1,10 @@
 $\Large\textbf{\color{orange}Quick Reference}$
 
-### -- PY32F002A --
+For PY32F002A,F003,F030.<br>
+All possible combinations of alternative functions are derived.<br>
+Even the conclusions of modules that are incomplete in functionality.
 
-Выведены все возможные комбинации альтернативных функций<br>
-Даже выводы неполных по функциональности модулей
+### -- PY32F002A --
 
 ![PY32F002AL15S6](./PinOut/PY32F002AL15S6_sop8.svg)
 
