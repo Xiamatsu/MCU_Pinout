@@ -1,0 +1,2590 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Создано Microsoft Visio, экспорт SVG PY32F003W16S6_sop16.svg 003W-sop16 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="25.5464in" height="13.6173in"
+		viewBox="0 0 1839.34 980.445" xml:space="preserve" color-interpolation-filters="sRGB" class="st48">
+	<v:documentProperties v:langID="1049" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#eeeaf2;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {stroke:#bfbfbf;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st3 {fill:#d3d3d3;stroke:#000000;stroke-linecap:butt;stroke-width:1.5}
+		.st4 {stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st5 {fill:#f2dcda;stroke:#ff0000;stroke-linecap:butt;stroke-width:1.25}
+		.st6 {fill:#ff0000;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st7 {fill:#92cddc;stroke:#0060cd;stroke-linecap:butt;stroke-width:1.25}
+		.st8 {fill:#000000;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st9 {fill:#eeeaf2;stroke:#000000;stroke-linecap:butt;stroke-width:1.25}
+		.st10 {fill:#ffbded;stroke:#cc0092;stroke-linecap:butt;stroke-width:1.25}
+		.st11 {font-size:1em}
+		.st12 {fill:#88ebf7;stroke:#00b8cc;stroke-linecap:butt;stroke-width:1.25}
+		.st13 {fill:#b5f4d3;stroke:#00cc5f;stroke-linecap:butt;stroke-width:1.25}
+		.st14 {fill:#a2ceff;stroke:#0060cd;stroke-linecap:butt;stroke-width:1.25}
+		.st15 {fill:#ffe97c;stroke:#ccaa00;stroke-linecap:butt;stroke-width:1.25}
+		.st16 {fill:#bbfff0;stroke:#00cca0;stroke-linecap:butt;stroke-width:1.25}
+		.st17 {fill:#e399ff;stroke:#9600cc;stroke-linecap:butt;stroke-width:1.25}
+		.st18 {fill:#dbeef3;stroke:#0060cd;stroke-linecap:butt;stroke-width:1.25}
+		.st19 {fill:#bfbfbf;stroke:#000000;stroke-linecap:butt;stroke-width:1.25}
+		.st20 {fill:#58e79c;stroke:#000000;stroke-dasharray:5,2.5;stroke-linecap:butt;stroke-width:1.25}
+		.st21 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st22 {fill:#9c4a09;font-family:Calibri;font-size:1.99999em;font-style:italic}
+		.st23 {fill:#ffffff;stroke:#000000;stroke-dasharray:5,2.5;stroke-linecap:butt;stroke-width:1.25}
+		.st24 {fill:#f2dcda;stroke:#000000;stroke-dasharray:5,2.5;stroke-linecap:butt;stroke-width:1.25}
+		.st25 {fill:#00b050;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st26 {stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st27 {fill:#d7e3bf;stroke:#00cca0;stroke-linecap:butt;stroke-width:1.25}
+		.st28 {fill:#d8d8d8;stroke:#000000;stroke-dasharray:5,2.5;stroke-linecap:butt;stroke-width:1.25}
+		.st29 {fill:#ea700d;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st30 {fill:#ffe97c;stroke:#ff0000;stroke-linecap:butt;stroke-width:1.25}
+		.st31 {fill:#7f7f7f;stroke:#000000;stroke-linecap:butt;stroke-width:1.25}
+		.st32 {fill:#ffffff;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st33 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st34 {fill:#0070c0;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st35 {fill:#c00000;font-family:Calibri;font-size:1.5em;font-style:italic}
+		.st36 {fill:#ff66d5;stroke:#923931;stroke-linecap:butt;stroke-width:1.25}
+		.st37 {fill:#66ffdd;stroke:#31859b;stroke-linecap:butt;stroke-width:1.25}
+		.st38 {fill:#f9c499;stroke:#bf9000;stroke-linecap:butt;stroke-width:1.25}
+		.st39 {fill:#fff2cc;stroke:#bf9000;stroke-linecap:butt;stroke-width:1.25}
+		.st40 {fill:#dba500;stroke:#923931;stroke-linecap:butt;stroke-width:1.25}
+		.st41 {fill:#f38521;stroke:#7f6000;stroke-linecap:butt;stroke-width:1.25}
+		.st42 {fill:#808080;stroke:#000000;stroke-linecap:butt;stroke-width:1.5}
+		.st43 {fill:none;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st44 {fill:#d8d8d8;font-family:Calibri;font-size:1.5em}
+		.st45 {fill:#d8d8d8;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st46 {fill:#f9c499;stroke:#7f6000;stroke-linecap:butt;stroke-width:1.25}
+		.st47 {fill:#ffe97c;stroke:#000000;stroke-linecap:butt;stroke-width:1.25}
+		.st48 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="36" v:index="14" v:groupContext="foregroundPage">
+		<title>003W-sop16</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="9"
+				v:shadowOffsetY="-9"/>
+		<v:layer v:name="0" v:index="0" v:snap="false"/>
+		<v:layer v:name="1" v:index="1" v:active="true"/>
+		<v:layer v:name="price" v:index="2"/>
+		<v:layer v:name="zero" v:index="3" v:visibility="hidden" v:print="false" v:snap="false" v:glue="false"/>
+		<g id="shape740-1" v:mID="740" v:groupContext="shape" v:layerMember="1" transform="translate(481.89,-396.85)">
+			<title>Лист.740</title>
+			<rect x="0" y="935.091" width="1298.27" height="45.3543" rx="5.66929" ry="5.66929" class="st1"/>
+		</g>
+		<g id="shape739-3" v:mID="739" v:groupContext="shape" v:layerMember="1" transform="translate(481.89,-345.827)">
+			<title>Лист.739</title>
+			<rect x="0" y="935.091" width="1298.27" height="45.3543" rx="5.66929" ry="5.66929" class="st1"/>
+		</g>
+		<g id="shape203-5" v:mID="203" v:groupContext="shape" v:layerMember="1" transform="translate(2046.27,81.8622) rotate(90)">
+			<title>Лист.203</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape202-8" v:mID="202" v:groupContext="shape" v:layerMember="1" transform="translate(1978.24,81.8622) rotate(90)">
+			<title>Лист.202</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape178-11" v:mID="178" v:groupContext="shape" transform="translate(2658.56,81.8622) rotate(90)">
+			<title>Лист.178</title>
+			<path d="M0 980.44 L439.37 980.44" class="st2"/>
+		</g>
+		<g id="shape177-14" v:mID="177" v:groupContext="shape" transform="translate(2726.59,80.4449) rotate(90)">
+			<title>Лист.177</title>
+			<path d="M0 980.44 L579.69 980.44" class="st2"/>
+		</g>
+		<g id="shape176-17" v:mID="176" v:groupContext="shape" transform="translate(2590.52,81.8622) rotate(90)">
+			<title>Лист.176</title>
+			<path d="M0 980.44 L569.76 980.44" class="st2"/>
+		</g>
+		<g id="shape175-20" v:mID="175" v:groupContext="shape" transform="translate(2522.49,81.8622) rotate(90)">
+			<title>Лист.175</title>
+			<path d="M0 980.44 L518.74 980.44" class="st2"/>
+		</g>
+		<g id="shape174-23" v:mID="174" v:groupContext="shape" transform="translate(2386.43,81.8622) rotate(90)">
+			<title>Лист.174</title>
+			<path d="M0 980.44 L569.76 980.44" class="st2"/>
+		</g>
+		<g id="shape173-26" v:mID="173" v:groupContext="shape" transform="translate(2250.37,81.8622) rotate(90)">
+			<title>Лист.173</title>
+			<path d="M0 980.44 L524.41 980.44" class="st2"/>
+		</g>
+		<g id="shape172-29" v:mID="172" v:groupContext="shape" transform="translate(2182.33,81.8622) rotate(90)">
+			<title>Лист.172</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape171-32" v:mID="171" v:groupContext="shape" transform="translate(2114.3,81.8622) rotate(90)">
+			<title>Лист.171</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape170-35" v:mID="170" v:groupContext="shape" transform="translate(1910.21,81.8622) rotate(90)">
+			<title>Лист.170</title>
+			<path d="M0 980.44 L518.74 980.44" class="st2"/>
+		</g>
+		<g id="shape169-38" v:mID="169" v:groupContext="shape" transform="translate(1842.18,81.8622) rotate(90)">
+			<title>Лист.169</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape168-41" v:mID="168" v:groupContext="shape" transform="translate(1774.15,81.8622) rotate(90)">
+			<title>Лист.168</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape167-44" v:mID="167" v:groupContext="shape" transform="translate(1706.11,81.8622) rotate(90)">
+			<title>Лист.167</title>
+			<path d="M0 980.44 L598.11 980.44" class="st2"/>
+		</g>
+		<g id="shape46-47" v:mID="46" v:groupContext="shape" v:layerMember="3" transform="translate(19.5,-19.5)" display="none">
+			<title>Лист.46</title>
+			<ellipse cx="3.17707" cy="977.268" rx="3.17707" ry="3.17707" class="st3"/>
+		</g>
+		<g id="shape47-49" v:mID="47" v:groupContext="shape" v:layerMember="3" transform="translate(1808.5,-949.606)"
+				display="none">
+			<title>Лист.47</title>
+			<ellipse cx="5.66929" cy="974.776" rx="5.66929" ry="5.66929" class="st3"/>
+		</g>
+		<g id="shape55-51" v:mID="55" v:groupContext="shape" transform="translate(488.352,1308.8) rotate(179.954)">
+			<title>Лист.55</title>
+			<path d="M0 980.44 L150.24 980.44" class="st4"/>
+		</g>
+		<g id="shape56-54" v:mID="56" v:groupContext="shape" transform="translate(138.898,-700.158)">
+			<title>Лист.56</title>
+			<desc>Vdd</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st5"/>
+			<text x="11.15" y="977.34" class="st6" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Vdd</text>		</g>
+		<g id="shape91-57" v:mID="91" v:groupContext="shape" v:layerMember="1" transform="translate(564.094,-890.079)">
+			<title>Лист.91</title>
+			<desc>Analog/ Sys</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="59.5276" cy="971.941" width="119.06" height="17.0079"/>
+			<path d="M-3.46 979.31 A2.08307 1.08012 -11.17 0 0 -2 980.44 L113.08 980.44 A2.08307 1.08012 -11.17 0 0 115.6 979.31
+						 L122.51 964.57 A2.08307 1.08012 -11.17 0 0 121.06 963.44 L5.97 963.44 A2.08307 1.08012 -11.17 0 0 3.46 964.57
+						 L-3.46 979.31 Z" class="st7"/>
+			<text x="16.63" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Analog/ Sys</text>		</g>
+		<g id="shape93-60" v:mID="93" v:groupContext="shape" v:layerMember="1" transform="translate(700.157,-890.079)">
+			<title>Лист.93</title>
+			<desc>AF0</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF0</text>		</g>
+		<g id="shape95-63" v:mID="95" v:groupContext="shape" v:layerMember="1" transform="translate(768.189,-890.079)">
+			<title>Лист.95</title>
+			<desc>AF1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF1</text>		</g>
+		<g id="shape96-66" v:mID="96" v:groupContext="shape" v:layerMember="1" transform="translate(836.22,-890.079)">
+			<title>Лист.96</title>
+			<desc>AF2</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF2</text>		</g>
+		<g id="shape97-69" v:mID="97" v:groupContext="shape" v:layerMember="1" transform="translate(904.252,-890.079)">
+			<title>Лист.97</title>
+			<desc>AF3</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF3</text>		</g>
+		<g id="shape98-72" v:mID="98" v:groupContext="shape" v:layerMember="1" transform="translate(972.283,-890.079)">
+			<title>Лист.98</title>
+			<desc>AF4</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF4</text>		</g>
+		<g id="shape99-75" v:mID="99" v:groupContext="shape" v:layerMember="1" transform="translate(1040.31,-890.079)">
+			<title>Лист.99</title>
+			<desc>AF5</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF5</text>		</g>
+		<g id="shape100-78" v:mID="100" v:groupContext="shape" v:layerMember="1" transform="translate(1108.35,-890.079)">
+			<title>Лист.100</title>
+			<desc>AF6</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF6</text>		</g>
+		<g id="shape101-81" v:mID="101" v:groupContext="shape" v:layerMember="1" transform="translate(1176.38,-890.079)">
+			<title>Лист.101</title>
+			<desc>AF7</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF7</text>		</g>
+		<g id="shape102-84" v:mID="102" v:groupContext="shape" v:layerMember="1" transform="translate(1244.41,-890.079)">
+			<title>Лист.102</title>
+			<desc>AF8</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF8</text>		</g>
+		<g id="shape104-87" v:mID="104" v:groupContext="shape" v:layerMember="1" transform="translate(1380.47,-890.079)">
+			<title>Лист.104</title>
+			<desc>AF10</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF10</text>		</g>
+		<g id="shape105-90" v:mID="105" v:groupContext="shape" v:layerMember="1" transform="translate(1448.5,-890.079)">
+			<title>Лист.105</title>
+			<desc>AF11</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF11</text>		</g>
+		<g id="shape106-93" v:mID="106" v:groupContext="shape" v:layerMember="1" transform="translate(1516.54,-890.079)">
+			<title>Лист.106</title>
+			<desc>AF12</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF12</text>		</g>
+		<g id="shape107-96" v:mID="107" v:groupContext="shape" v:layerMember="1" transform="translate(1584.57,-890.079)">
+			<title>Лист.107</title>
+			<desc>AF13</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF13</text>		</g>
+		<g id="shape108-99" v:mID="108" v:groupContext="shape" v:layerMember="1" transform="translate(1652.6,-890.079)">
+			<title>Лист.108</title>
+			<desc>AF14</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF14</text>		</g>
+		<g id="shape109-102" v:mID="109" v:groupContext="shape" v:layerMember="1" transform="translate(1720.63,-890.079)">
+			<title>Лист.109</title>
+			<desc>AF15</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="7.05" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF15</text>		</g>
+		<g id="shape157-105" v:mID="157" v:groupContext="shape" v:layerMember="1" transform="translate(765.354,-187.087)">
+			<title>Лист.157</title>
+			<desc>UART1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st10"/>
+			<text x="3.53" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>UART<tspan
+						class="st11" v:langID="1049">1</tspan></text>		</g>
+		<g id="shape158-109" v:mID="158" v:groupContext="shape" v:layerMember="1" transform="translate(1513.7,-187.087)">
+			<title>Лист.158</title>
+			<desc>I2C</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st12"/>
+			<text x="16.82" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>I2C</text>		</g>
+		<g id="shape159-112" v:mID="159" v:groupContext="shape" v:layerMember="1" transform="translate(1377.64,-187.087)">
+			<title>Лист.159</title>
+			<desc>SPI1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st13"/>
+			<text x="12.8" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SPI<tspan class="st11"
+						v:langID="1049">1</tspan></text>		</g>
+		<g id="shape160-116" v:mID="160" v:groupContext="shape" v:layerMember="1" transform="translate(629.291,-187.087)">
+			<title>Лист.160</title>
+			<desc>ADC</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st14"/>
+			<text x="12.9" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ADC</text>		</g>
+		<g id="shape161-119" v:mID="161" v:groupContext="shape" v:layerMember="1" transform="translate(1445.67,-187.087)">
+			<title>Лист.161</title>
+			<desc>SYS</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st15"/>
+			<text x="15.82" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SYS</text>		</g>
+		<g id="shape162-122" v:mID="162" v:groupContext="shape" v:layerMember="1" transform="translate(833.386,-187.087)">
+			<title>Лист.162</title>
+			<desc>TIM1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st16"/>
+			<text x="9.44" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TIM1</text>		</g>
+		<g id="shape163-125" v:mID="163" v:groupContext="shape" v:layerMember="1" transform="translate(1173.54,-187.087)">
+			<title>Лист.163</title>
+			<desc>Eventout</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="36.8504" cy="969.106" width="73.71" height="22.6772"/>
+			<path d="M-2.14 978.93 A1.59715 1.16277 -61.94 0 0 -1.24 980.44 L70 980.44 A1.59715 1.16277 -61.94 0 0 71.56 978.93 L75.84
+						 959.28 A1.59715 1.16277 -61.94 0 0 74.94 957.77 L3.7 957.77 A1.59715 1.16277 -61.94 0 0 2.14 959.28 L-2.14
+						 978.93 Z" class="st17"/>
+			<text x="4.24" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Eventout</text>		</g>
+		<g id="shape164-128" v:mID="164" v:groupContext="shape" v:layerMember="1" transform="translate(561.26,-187.087)">
+			<title>Лист.164</title>
+			<desc>COMP</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st18"/>
+			<text x="5.41" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>COMP</text>		</g>
+		<g id="shape165-131" v:mID="165" v:groupContext="shape" v:layerMember="1" transform="translate(496.063,-187.087)">
+			<title>Лист.165</title>
+			<desc>GPIO</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-2.47 978.93 A1.67254 1.28118 -48.29 0 0 -1.43 980.44 L52.43 980.44 A1.67254 1.28118 -48.29 0 0 54.22 978.93
+						 L59.16 959.28 A1.67254 1.28118 -48.29 0 0 58.12 957.77 L4.27 957.77 A1.67254 1.28118 -48.29 0 0 2.47 959.28
+						 L-2.47 978.93 Z" class="st19"/>
+			<text x="9.86" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>GPIO</text>		</g>
+		<g id="shape182-134" v:mID="182" v:groupContext="shape" v:layerMember="1" transform="translate(697.323,-187.087)">
+			<title>Лист.182</title>
+			<desc>SPI2</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st20"/>
+			<text x="12.8" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SPI<tspan class="st11"
+						v:langID="1049">2</tspan></text>		</g>
+		<g id="shape184-138" v:mID="184" v:groupContext="shape" transform="translate(63.7795,-907.087)">
+			<title>Лист.184</title>
+			<desc>PY32F003W1xS6</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="102.756" cy="971.941" width="205.52" height="17.0079"/>
+			<rect x="0" y="963.437" width="205.512" height="17.0079" class="st21"/>
+			<text x="4" y="979.14" class="st22" v:langID="1033"><v:paragraph/><v:tabList/>PY32F003W1xS6</text>		</g>
+		<g id="shape204-141" v:mID="204" v:groupContext="shape" v:layerMember="1" transform="translate(2318.4,81.8622) rotate(90)">
+			<title>Лист.204</title>
+			<path d="M0 980.44 L518.74 980.44" class="st2"/>
+		</g>
+		<g id="shape206-144" v:mID="206" v:groupContext="shape" v:layerMember="1" transform="translate(489.38,-150.236)">
+			<title>Лист.206</title>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st23"/>
+		</g>
+		<g id="shape207-146" v:mID="207" v:groupContext="shape" v:layerMember="1" transform="translate(561.141,-150.945)">
+			<title>Лист.207</title>
+			<desc>- not in the documentation, from the PY32F030 chip</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="215.881" cy="969.815" width="431.77" height="21.2598"/>
+			<rect x="0" y="959.185" width="431.761" height="21.2598" class="st21"/>
+			<text x="8.07" y="975.21" class="st8" v:langID="1049"><v:paragraph/><v:tabList/>- not in the documentation, from the PY32F030 chip</text>		</g>
+		<g id="shape211-149" v:mID="211" v:groupContext="shape" v:layerMember="3" transform="translate(651.969,-209.766)"
+				display="none">
+			<title>Лист.211</title>
+			<desc>IR *</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st24"/>
+			<text x="14.67" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>IR *</text>		</g>
+		<g id="shape212-152" v:mID="212" v:groupContext="shape" v:layerMember="3" transform="translate(586.772,-345.829)"
+				display="none">
+			<title>Лист.212</title>
+			<desc>IRout</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st24"/>
+			<text x="6.1" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>IRout</text>		</g>
+		<g id="shape221-155" v:mID="221" v:groupContext="shape" v:layerMember="3" transform="translate(305.575,-62.3649)"
+				display="none">
+			<title>Лист.221</title>
+			<desc>// Promelec.ru : мин. 878 шт. 9.90 руб/шт. ( 2026.02.01 ) // ...</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="251.433" cy="971.941" width="502.87" height="17.0079"/>
+			<rect x="0" y="963.437" width="502.866" height="17.0079" class="st21"/>
+			<text x="4" y="966.54" class="st25" v:langID="1049"><v:paragraph/><v:tabList/>//  <tspan class="st11" v:langID="1033">Promelec.ru :  </tspan>мин. <tspan
+						class="st11" v:langID="1033"> </tspan><tspan class="st11" v:langID="1033">878</tspan> шт.  <tspan
+						class="st11" v:langID="1033">9</tspan>.<tspan class="st11" v:langID="1033">90</tspan> руб/шт.    ( 2026.02.01 )<v:lf/><tspan
+						x="4" dy="1.2em" class="st11">//  </tspan><tspan class="st11" v:langID="1033">Ozon.ru :   318 </tspan>руб. / <tspan
+						class="st11" v:langID="1033">2</tspan>0 шт.  ( 2026.01.01 )</text>		</g>
+		<g id="shape295-166" v:mID="295" v:groupContext="shape" v:layerMember="1"
+				transform="translate(445.717,1325.69) rotate(179.824)">
+			<title>Лист.295</title>
+			<path d="M0 980.44 L77.04 980.44" class="st4"/>
+		</g>
+		<g id="shape296-169" v:mID="296" v:groupContext="shape" v:layerMember="1"
+				transform="translate(242.568,1334.51) rotate(-165.53)">
+			<title>Лист.296</title>
+			<path d="M0 980.44 L90.75 980.44" class="st4"/>
+		</g>
+		<g id="shape297-172" v:mID="297" v:groupContext="shape" v:layerMember="1"
+				transform="translate(312.2,-680.541) rotate(0.0735521)">
+			<title>Лист.297</title>
+			<path d="M0 980.44 L176.62 980.44" class="st4"/>
+		</g>
+		<g id="shape301-175" v:mID="301" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-638.163,46.7795) rotate(-71.5651)">
+			<title>Лист.301</title>
+			<path d="M0 980.44 L60 980.44" class="st4"/>
+		</g>
+		<g id="shape314-178" v:mID="314" v:groupContext="shape" v:layerMember="3" transform="translate(1539.21,-419.53)"
+				display="none">
+			<title>Лист.314</title>
+			<desc>IRout</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st24"/>
+			<text x="6.1" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>IRout</text>		</g>
+		<g id="shape319-181" v:mID="319" v:groupContext="shape" v:layerMember="1"
+				transform="translate(1107.7,605.703) rotate(109.385)">
+			<title>Лист.319</title>
+			<path d="M0 980.44 L81.13 980.44" class="st26"/>
+		</g>
+		<g id="shape320-184" v:mID="320" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-677.848,990.016) rotate(-108.435)">
+			<title>Лист.320</title>
+			<path d="M0 980.44 L197.21 980.44" class="st4"/>
+		</g>
+		<g id="shape321-187" v:mID="321" v:groupContext="shape" v:layerMember="1" transform="translate(1105.51,-187.087)">
+			<title>Лист.321</title>
+			<desc>LPTIM</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st27"/>
+			<text x="5.57" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>LPTIM</text>		</g>
+		<g id="shape409-190" v:mID="409" v:groupContext="shape" v:layerMember="1" transform="translate(901.417,-187.087)">
+			<title>Лист.409</title>
+			<desc>LED</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-2.47 978.93 A1.67254 1.28118 -48.29 0 0 -1.43 980.44 L52.43 980.44 A1.67254 1.28118 -48.29 0 0 54.22 978.93
+						 L59.16 959.28 A1.67254 1.28118 -48.29 0 0 58.12 957.77 L4.27 957.77 A1.67254 1.28118 -48.29 0 0 2.47 959.28
+						 L-2.47 978.93 Z" class="st28"/>
+			<text x="14.63" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>LED</text>		</g>
+		<g id="shape420-193" v:mID="420" v:groupContext="shape" v:layerMember="1" transform="translate(70.8661,-866.693)">
+			<title>Лист.420</title>
+			<desc>sop-16 ( 4 x 10 mm e=1.27 )</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="134.646" cy="968.398" width="269.3" height="24.0945"/>
+			<rect x="0" y="956.35" width="269.291" height="24.0945" class="st21"/>
+			<text x="4" y="973.8" class="st29" v:langID="1033"><v:paragraph/><v:tabList/>sop-16 ( 4 x 10 mm  e=1.27 )</text>		</g>
+		<g id="shape431-196" v:mID="431" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-584.336,-7.30423) rotate(-68.1986)">
+			<title>Лист.431</title>
+			<path d="M0 980.44 L30.53 980.44" class="st4"/>
+		</g>
+		<g id="shape432-199" v:mID="432" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-516.938,-81.6428) rotate(-63.4351)">
+			<title>Лист.432</title>
+			<path d="M0 980.44 L12.68 980.44" class="st4"/>
+		</g>
+		<g id="group539-202" transform="translate(487.559,-320.315)" v:mID="539" v:groupContext="group" v:layerMember="1">
+			<title>Лист.539</title>
+			<g id="shape150-203" v:mID="150" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1258.58,1952.39) rotate(180)">
+				<title>Лист.150</title>
+				<path d="M0 980.44 L1258.58 980.44" class="st4"/>
+			</g>
+			<g id="shape51-206" v:mID="51" v:groupContext="shape" v:layerMember="1" transform="translate(8.50392,0)">
+				<title>Лист.51</title>
+				<desc>PA13</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="6.53" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA13</text>			</g>
+			<g id="shape74-209" v:mID="74" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-1.13687E-13)">
+				<title>Лист.74</title>
+				<desc>SWD</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st30"/>
+				<text x="7.89" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SWD</text>			</g>
+			<g id="shape77-212" v:mID="77" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-1.13687E-13)">
+				<title>Лист.77</title>
+				<desc>MCO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st15"/>
+				<text x="7.23" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MCO</text>			</g>
+			<g id="shape139-215" v:mID="139" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,-1.13687E-13)">
+				<title>Лист.139</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape140-218" v:mID="140" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,-1.13687E-13)">
+				<title>Лист.140</title>
+				<desc>CH2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH2</text>			</g>
+			<g id="shape141-221" v:mID="141" v:groupContext="shape" v:layerMember="1" transform="translate(756.85,-1.13687E-13)">
+				<title>Лист.141</title>
+				<desc>U1RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1RX</text>			</g>
+			<g id="shape142-224" v:mID="142" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-1.13687E-13)">
+				<title>Лист.142</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+		</g>
+		<g id="shape551-227" v:mID="551" v:groupContext="shape" v:layerMember="1" transform="translate(138.898,-394.016)">
+			<title>Лист.551</title>
+			<desc>Vss</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st31"/>
+			<text x="13.4" y="977.34" class="st32" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>Vss</text>		</g>
+		<g id="shape553-230" v:mID="553" v:groupContext="shape" v:layerMember="1"
+				transform="translate(242.568,1306.17) rotate(-165.53)">
+			<title>Лист.553</title>
+			<path d="M0 980.44 L46.32 980.44" class="st4"/>
+		</g>
+		<g id="shape554-233" v:mID="554" v:groupContext="shape" v:layerMember="1"
+				transform="translate(732.552,1413.88) rotate(165.53)">
+			<title>Лист.554</title>
+			<path d="M0 980.44 L90.75 980.44" class="st4"/>
+		</g>
+		<g id="shape555-236" v:mID="555" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-672.179,46.7793) rotate(-71.5651)">
+			<title>Лист.555</title>
+			<path d="M0 980.44 L89.64 980.44" class="st4"/>
+		</g>
+		<g id="shape556-239" v:mID="556" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-706.195,46.7794) rotate(-71.5651)">
+			<title>Лист.556</title>
+			<path d="M0 980.44 L119.27 980.44" class="st4"/>
+		</g>
+		<g id="shape557-242" v:mID="557" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-740.211,46.7794) rotate(-71.5651)">
+			<title>Лист.557</title>
+			<path d="M0 980.44 L148.91 980.44" class="st4"/>
+		</g>
+		<g id="shape558-245" v:mID="558" v:groupContext="shape" v:layerMember="1" transform="translate(286.299,-708.661)">
+			<title>Лист.558</title>
+			<path d="M0 980.44 L201.26 980.44" class="st4"/>
+		</g>
+		<g id="shape559-248" v:mID="559" v:groupContext="shape" v:layerMember="1"
+				transform="translate(260.62,-736.769) rotate(-0.0603453)">
+			<title>Лист.559</title>
+			<path d="M0 980.44 L225.91 980.44" class="st4"/>
+		</g>
+		<g id="shape560-251" v:mID="560" v:groupContext="shape" v:layerMember="1"
+				transform="translate(235.209,-764.892) rotate(-0.105342)">
+			<title>Лист.560</title>
+			<path d="M0 980.44 L250.55 980.44" class="st4"/>
+		</g>
+		<g id="shape628-254" v:mID="628" v:groupContext="shape" v:layerMember="1"
+				transform="translate(487.559,1632.07) rotate(180)">
+			<title>Лист.628</title>
+			<path d="M0 980.44 L210.71 980.44" class="st4"/>
+		</g>
+		<g id="shape629-257" v:mID="629" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-653.281,961.67) rotate(-108.435)">
+			<title>Лист.629</title>
+			<path d="M0 980.44 L167.33 980.44" class="st4"/>
+		</g>
+		<g id="shape630-260" v:mID="630" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-632.494,921.985) rotate(-108.435)">
+			<title>Лист.630</title>
+			<path d="M0 980.44 L125.5 980.44" class="st4"/>
+		</g>
+		<g id="shape631-263" v:mID="631" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-746.065,885.645) rotate(-108.816)">
+			<title>Лист.631</title>
+			<path d="M0 980.44 L80.86 980.44" class="st33"/>
+		</g>
+		<g id="shape637-266" v:mID="637" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-572.997,885.361) rotate(-111.801)">
+			<title>Лист.637</title>
+			<path d="M0 980.44 L30.53 980.44" class="st4"/>
+		</g>
+		<g id="shape638-269" v:mID="638" v:groupContext="shape" v:layerMember="1"
+				transform="translate(487.559,1501.68) rotate(180)">
+			<title>Лист.638</title>
+			<path d="M0 980.44 L150.24 980.44" class="st4"/>
+		</g>
+		<g id="shape639-272" v:mID="639" v:groupContext="shape" v:layerMember="1" transform="translate(396.85,-111.26)">
+			<title>Лист.639</title>
+			<desc>Cortex-M0+; 32MHz; 16-64K Flash; 2-8K RAM; 1.7~5.5V; DMA; USA...</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="591.449" cy="971.941" width="1182.9" height="17.0079"/>
+			<rect x="0" y="963.437" width="1182.9" height="17.0079" class="st21"/>
+			<text x="4" y="977.34" class="st34" v:langID="1033"><v:paragraph/><v:tabList/>Cortex-M0+; 32MHz;  16-64K Flash; 2-8K RAM; 1.7~5.5V; DMA; USART1,2; SPI1; I2C; RTC</text>		</g>
+		<g id="shape640-275" v:mID="640" v:groupContext="shape" v:layerMember="1" transform="translate(588.562,-70.1575)">
+			<title>Лист.640</title>
+			<desc>( Real from PY32F030; 48MHz; + PLL; SPI2)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="340.016" cy="971.941" width="680.04" height="17.0079"/>
+			<rect x="0" y="963.437" width="680.031" height="17.0079" class="st21"/>
+			<text x="4" y="977.34" class="st35" v:langID="1033"><v:paragraph/><v:tabList/>( Real from PY32F030; 48MHz;  + PLL; SPI2)</text>		</g>
+		<g id="shape641-278" v:mID="641" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,-90.7087)">
+			<title>Лист.641</title>
+			<desc>TIM1, 3, 14, 16, 17; LPTIM; IWDT; WWDT; ADC12, TS, Vref; COMP...</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="364.677" cy="971.941" width="729.36" height="17.0079"/>
+			<rect x="0" y="963.437" width="729.354" height="17.0079" class="st21"/>
+			<text x="4" y="977.34" class="st34" v:langID="1033"><v:paragraph/><v:tabList/>TIM1, 3, 14, 16, 17; LPTIM; IWDT; WWDT;  ADC12, TS, Vref;  COMP1,2;  CRC32.</text>		</g>
+		<g id="shape645-281" v:mID="645" v:groupContext="shape" v:layerMember="1"
+				transform="translate(487.559,1660.42) rotate(180)">
+			<title>Лист.645</title>
+			<path d="M0 980.44 L235.28 980.44" class="st4"/>
+		</g>
+		<g id="shape103-284" v:mID="103" v:groupContext="shape" v:layerMember="1" transform="translate(1312.44,-890.079)">
+			<title>Лист.103</title>
+			<desc>AF9</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st9"/>
+			<text x="11.61" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>AF9</text>		</g>
+		<g id="shape699-287" v:mID="699" v:groupContext="shape" v:layerMember="1" transform="translate(1309.61,-187.087)">
+			<title>Лист.699</title>
+			<desc>UART2</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st36"/>
+			<text x="3.53" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>UART2</text>		</g>
+		<g id="shape700-290" v:mID="700" v:groupContext="shape" v:layerMember="1" transform="translate(1581.73,-187.087)">
+			<title>Лист.700</title>
+			<desc>TIM3</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st37"/>
+			<text x="9.44" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TIM3</text>		</g>
+		<g id="shape701-293" v:mID="701" v:groupContext="shape" v:layerMember="1" transform="translate(1717.8,-187.087)">
+			<title>Лист.701</title>
+			<desc>RTC</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st38"/>
+			<text x="14.37" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>RTC</text>		</g>
+		<g id="shape704-296" v:mID="704" v:groupContext="shape" v:layerMember="1" transform="translate(969.449,-187.087)">
+			<title>Лист.704</title>
+			<desc>TIM14</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st39"/>
+			<text x="4.88" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TIM14</text>		</g>
+		<g id="shape706-299" v:mID="706" v:groupContext="shape" v:layerMember="1" transform="translate(1037.48,-187.087)">
+			<title>Лист.706</title>
+			<desc>TIM17</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st40"/>
+			<text x="4.88" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TIM17</text>		</g>
+		<g id="shape707-302" v:mID="707" v:groupContext="shape" v:layerMember="1" transform="translate(1037.48,-155.906)">
+			<title>Лист.707</title>
+			<desc>TIM16</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.3465" cy="969.106" width="56.7" height="22.6772"/>
+			<path d="M-1.65 978.93 a1.54533 0.924427 -75.03 0 0 0.691702 1.51181 L53.85 980.44 a1.54533 0.924427 -75.03 0 0 1.19806
+						 -1.51181 L58.34 959.28 a1.54533 0.924427 -75.03 0 0 -0.691702 -1.51181 L2.84 957.77 a1.54533 0.924427 -75.03
+						 0 0 -1.19806 1.51181 L-1.65 978.93 Z" class="st41"/>
+			<text x="4.88" y="974.51" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>TIM16</text>		</g>
+		<g id="group717-305" transform="translate(138.898,-487.559)" v:mID="717" v:groupContext="group" v:layerMember="1">
+			<title>Лист.717</title>
+			<g id="shape434-306" v:mID="434" v:groupContext="shape" transform="translate(-708.319,957.768) rotate(-90)">
+				<title>Лист.434</title>
+				<rect x="0" y="708.319" width="90.7087" height="272.126" rx="8.50394" ry="8.50394" class="st42"/>
+			</g>
+			<g id="shape435-308" v:mID="435" v:groupContext="shape" transform="translate(-963.437,937.925) rotate(-90)">
+				<title>Лист.435</title>
+				<ellipse cx="5.66929" cy="974.776" rx="5.66929" ry="5.66929" class="st3"/>
+			</g>
+			<g id="shape436-310" v:mID="436" v:groupContext="shape" transform="translate(-954.933,949.264) rotate(-90)">
+				<title>Лист.436</title>
+				<desc>1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="4.25197" cy="971.941" width="8.51" height="17.0079"/>
+				<rect x="0" y="963.437" width="8.50394" height="17.0079" class="st43"/>
+				<text x="0" y="977.34" class="st44" v:langID="1049"><v:paragraph/><v:tabList/>1</text>			</g>
+			<g id="shape438-313" v:mID="438" v:groupContext="shape" transform="translate(-920.917,949.264) rotate(-90)">
+				<title>Лист.438</title>
+				<desc>2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="971.941" width="10.96" height="17.0079"/>
+				<rect x="0" y="963.437" width="10.9505" height="17.0079" class="st43"/>
+				<text x="0" y="977.34" class="st44" v:langID="1049"><v:paragraph/><v:tabList/>2</text>			</g>
+			<g id="shape440-316" v:mID="440" v:groupContext="shape" transform="translate(-887.625,949.264) rotate(-90)">
+				<title>Лист.440</title>
+				<desc>3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1049"><v:paragraph/><v:tabList/>3</text>			</g>
+			<g id="shape441-319" v:mID="441" v:groupContext="shape" transform="translate(-955.657,891.558) rotate(-90)">
+				<title>Лист.441</title>
+				<desc>16</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>16</text>			</g>
+			<g id="shape442-322" v:mID="442" v:groupContext="shape" transform="translate(-852.886,949.264) rotate(-90)">
+				<title>Лист.442</title>
+				<desc>4</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1049"><v:paragraph/><v:tabList/>4</text>			</g>
+			<g id="shape443-325" v:mID="443" v:groupContext="shape" transform="translate(-819.594,949.264) rotate(-90)">
+				<title>Лист.443</title>
+				<desc>5</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1049"><v:paragraph/><v:tabList/>5</text>			</g>
+			<g id="group445-328" transform="translate(-957.768,980.445) rotate(-90)" v:mID="445" v:groupContext="group">
+				<title>Лист.445</title>
+				<g id="shape446-329" v:mID="446" v:groupContext="shape">
+					<title>Лист.446</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape447-331" v:mID="447" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.447</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape448-334" v:mID="448" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.448</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group449-337" transform="translate(-923.752,980.445) rotate(-90)" v:mID="449" v:groupContext="group">
+				<title>Лист.449</title>
+				<g id="shape450-338" v:mID="450" v:groupContext="shape">
+					<title>Лист.450</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape451-340" v:mID="451" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.451</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape452-343" v:mID="452" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.452</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group453-346" transform="translate(-855.72,980.445) rotate(-90)" v:mID="453" v:groupContext="group">
+				<title>Лист.453</title>
+				<g id="shape454-347" v:mID="454" v:groupContext="shape">
+					<title>Лист.454</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape455-349" v:mID="455" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.455</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape456-352" v:mID="456" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.456</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group457-355" transform="translate(-821.705,980.445) rotate(-90)" v:mID="457" v:groupContext="group">
+				<title>Лист.457</title>
+				<g id="shape458-356" v:mID="458" v:groupContext="shape">
+					<title>Лист.458</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape459-358" v:mID="459" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.459</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape460-361" v:mID="460" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.460</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group461-364" transform="translate(-957.768,867.059) rotate(-90)" v:mID="461" v:groupContext="group">
+				<title>Лист.461</title>
+				<g id="shape462-365" v:mID="462" v:groupContext="shape">
+					<title>Лист.462</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape463-367" v:mID="463" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.463</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape464-370" v:mID="464" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.464</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group465-373" transform="translate(-923.752,867.059) rotate(-90)" v:mID="465" v:groupContext="group">
+				<title>Лист.465</title>
+				<g id="shape466-374" v:mID="466" v:groupContext="shape">
+					<title>Лист.466</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape467-376" v:mID="467" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.467</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape468-379" v:mID="468" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.468</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group469-382" transform="translate(-855.72,867.059) rotate(-90)" v:mID="469" v:groupContext="group">
+				<title>Лист.469</title>
+				<g id="shape470-383" v:mID="470" v:groupContext="shape">
+					<title>Лист.470</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape471-385" v:mID="471" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.471</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape472-388" v:mID="472" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.472</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group473-391" transform="translate(-821.705,867.059) rotate(-90)" v:mID="473" v:groupContext="group">
+				<title>Лист.473</title>
+				<g id="shape474-392" v:mID="474" v:groupContext="shape">
+					<title>Лист.474</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape475-394" v:mID="475" v:groupContext="shape" transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.475</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape476-397" v:mID="476" v:groupContext="shape" transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.476</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group477-400" transform="translate(-889.736,867.059) rotate(-90)" v:mID="477" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.477</title>
+				<g id="shape478-401" v:mID="478" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.478</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape479-403" v:mID="479" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.479</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape480-406" v:mID="480" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.480</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group481-409" transform="translate(-889.736,980.445) rotate(-90)" v:mID="481" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.481</title>
+				<g id="shape482-410" v:mID="482" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.482</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape483-412" v:mID="483" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.483</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape484-415" v:mID="484" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.484</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group487-418" transform="translate(-787.689,867.059) rotate(-90)" v:mID="487" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.487</title>
+				<g id="shape488-419" v:mID="488" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.488</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape489-421" v:mID="489" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.489</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape490-424" v:mID="490" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.490</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group491-427" transform="translate(-753.673,867.059) rotate(-90)" v:mID="491" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.491</title>
+				<g id="shape492-428" v:mID="492" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.492</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape493-430" v:mID="493" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.493</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape494-433" v:mID="494" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.494</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group503-436" transform="translate(-719.657,867.059) rotate(-90)" v:mID="503" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.503</title>
+				<g id="shape504-437" v:mID="504" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.504</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape505-439" v:mID="505" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.505</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape506-442" v:mID="506" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.506</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group507-445" transform="translate(-787.689,980.445) rotate(-90)" v:mID="507" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.507</title>
+				<g id="shape508-446" v:mID="508" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.508</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape509-448" v:mID="509" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.509</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape510-451" v:mID="510" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.510</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group511-454" transform="translate(-753.673,980.445) rotate(-90)" v:mID="511" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.511</title>
+				<g id="shape512-455" v:mID="512" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.512</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape513-457" v:mID="513" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.513</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape514-460" v:mID="514" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.514</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="group523-463" transform="translate(-719.657,980.445) rotate(-90)" v:mID="523" v:groupContext="group"
+					v:layerMember="1">
+				<title>Лист.523</title>
+				<g id="shape524-464" v:mID="524" v:groupContext="shape" v:layerMember="1">
+					<title>Лист.524</title>
+					<rect x="0" y="969.106" width="22.6772" height="11.3386" class="st45"/>
+				</g>
+				<g id="shape525-466" v:mID="525" v:groupContext="shape" v:layerMember="1"
+						transform="translate(994.618,969.106) rotate(90)">
+					<title>Лист.525</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+				<g id="shape526-469" v:mID="526" v:groupContext="shape" v:layerMember="1"
+						transform="translate(988.949,969.106) rotate(90)">
+					<title>Лист.526</title>
+					<path d="M0 980.44 L11.34 980.44" class="st33"/>
+				</g>
+			</g>
+			<g id="shape527-472" v:mID="527" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-921.606,891.559) rotate(-90)">
+				<title>Лист.527</title>
+				<desc>15</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>15</text>			</g>
+			<g id="shape528-475" v:mID="528" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-853.61,892.149) rotate(-90)">
+				<title>Лист.528</title>
+				<desc>13</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>13</text>			</g>
+			<g id="shape529-478" v:mID="529" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-819.594,892.149) rotate(-90)">
+				<title>Лист.529</title>
+				<desc>12</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>12</text>			</g>
+			<g id="shape530-481" v:mID="530" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-785.578,892.149) rotate(-90)">
+				<title>Лист.530</title>
+				<desc>11</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>11</text>			</g>
+			<g id="shape531-484" v:mID="531" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-887.625,892.571) rotate(-90)">
+				<title>Лист.531</title>
+				<desc>14</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>14</text>			</g>
+			<g id="shape532-487" v:mID="532" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-784.854,949.264) rotate(-90)">
+				<title>Лист.532</title>
+				<desc>6</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="971.941" width="10.96" height="17.0079"/>
+				<rect x="0" y="963.437" width="10.9505" height="17.0079" class="st43"/>
+				<text x="0" y="977.34" class="st44" v:langID="1033"><v:paragraph/><v:tabList/>6</text>			</g>
+			<g id="shape533-490" v:mID="533" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-751.562,949.264) rotate(-90)">
+				<title>Лист.533</title>
+				<desc>7</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1033"><v:paragraph/><v:tabList/>7</text>			</g>
+			<g id="shape534-493" v:mID="534" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-716.823,949.264) rotate(-90)">
+				<title>Лист.534</title>
+				<desc>8</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1033"><v:paragraph/><v:tabList/>8</text>			</g>
+			<g id="shape535-496" v:mID="535" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-717.547,886.513) rotate(-90)">
+				<title>Лист.535</title>
+				<desc>9</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="5.47525" cy="972.665" width="10.96" height="15.5602"/>
+				<rect x="0" y="964.885" width="10.9505" height="15.5602" class="st43"/>
+				<text x="0" y="978.06" class="st44" v:langID="1033"><v:paragraph/><v:tabList/>9</text>			</g>
+			<g id="shape536-499" v:mID="536" v:groupContext="shape" v:layerMember="1"
+					transform="translate(-751.562,893.288) rotate(-90)">
+				<title>Лист.536</title>
+				<desc>10</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="9.22103" cy="972.665" width="18.45" height="15.5602"/>
+				<rect x="0" y="964.885" width="18.4421" height="15.5602" class="st43"/>
+				<text x="0.2" y="978.06" class="st44" v:langID="1033"><v:paragraph v:horizAlign="2"/><v:tabList/>10</text>			</g>
+		</g>
+		<g id="group718-502" transform="translate(487.559,-348.661)" v:mID="718" v:groupContext="group" v:layerMember="1">
+			<title>Лист.718</title>
+			<g id="shape152-503" v:mID="152" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1258.58,1952.39) rotate(180)">
+				<title>Лист.152</title>
+				<path d="M0 980.44 L1258.58 980.44" class="st4"/>
+			</g>
+			<g id="shape60-506" v:mID="60" v:groupContext="shape" v:layerMember="1" transform="translate(8.50394,0)">
+				<title>Лист.60</title>
+				<desc>PA14</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="6.53" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA14</text>			</g>
+			<g id="shape83-509" v:mID="83" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-4.51568E-06)">
+				<title>Лист.83</title>
+				<desc>MCO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st15"/>
+				<text x="7.23" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MCO</text>			</g>
+			<g id="shape84-512" v:mID="84" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-4.51568E-06)">
+				<title>Лист.84</title>
+				<desc>SWC</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st30"/>
+				<text x="8.73" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SWC</text>			</g>
+			<g id="shape143-515" v:mID="143" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-4.51568E-06)">
+				<title>Лист.143</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape144-518" v:mID="144" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,-4.51568E-06)">
+				<title>Лист.144</title>
+				<desc>U1TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1TX</text>			</g>
+			<g id="shape678-521" v:mID="678" v:groupContext="shape" v:layerMember="1" transform="translate(483.307,-4.51568E-06)">
+				<title>Лист.678</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+		</g>
+		<g id="group719-524" transform="translate(487.559,-700.157)" v:mID="719" v:groupContext="group" v:layerMember="1">
+			<title>Лист.719</title>
+			<g id="shape428-525" v:mID="428" v:groupContext="shape" v:layerMember="1" transform="translate(1.91847E-13,-8.50396)">
+				<title>Лист.428</title>
+				<path d="M0 980.44 L1054.49 980.44" class="st4"/>
+			</g>
+			<g id="shape329-528" v:mID="329" v:groupContext="shape" v:layerMember="1" transform="translate(8.50395,-3.79242E-05)">
+				<title>Лист.329</title>
+				<desc>PA7</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA7</text>			</g>
+			<g id="shape357-531" v:mID="357" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,-3.79242E-05)">
+				<title>Лист.357</title>
+				<desc>CH1N</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="4.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1N</text>			</g>
+			<g id="shape363-534" v:mID="363" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-3.79242E-05)">
+				<title>Лист.363</title>
+				<desc>A7</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A7</text>			</g>
+			<g id="shape364-537" v:mID="364" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-3.79242E-05)">
+				<title>Лист.364</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape365-540" v:mID="365" v:groupContext="shape" v:layerMember="1" transform="translate(620.787,-3.79242E-05)">
+				<title>Лист.365</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape367-543" v:mID="367" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-3.79242E-05)">
+				<title>Лист.367</title>
+				<desc>C2out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C2out</text>			</g>
+			<g id="shape369-546" v:mID="369" v:groupContext="shape" v:layerMember="1" transform="translate(756.85,-3.79242E-05)">
+				<title>Лист.369</title>
+				<desc>U1TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1TX</text>			</g>
+			<g id="shape371-549" v:mID="371" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,-3.79242E-05)">
+				<title>Лист.371</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape372-552" v:mID="372" v:groupContext="shape" v:layerMember="1" transform="translate(1028.98,-3.79242E-05)">
+				<title>Лист.372</title>
+				<desc>SDA</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="10.7" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SDA</text>			</g>
+			<g id="shape688-555" v:mID="688" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,-3.79242E-05)">
+				<title>Лист.688</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape705-558" v:mID="705" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,-3.79242E-05)">
+				<title>Лист.705</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st39"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+			<g id="shape709-561" v:mID="709" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,0)">
+				<title>Лист.709</title>
+				<desc>CH2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH2</text>			</g>
+			<g id="shape715-564" v:mID="715" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,-3.79242E-05)">
+				<title>Лист.715</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st40"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+		</g>
+		<g id="group720-567" transform="translate(487.559,-671.811)" v:mID="720" v:groupContext="group" v:layerMember="1">
+			<title>Лист.720</title>
+			<g id="shape429-568" v:mID="429" v:groupContext="shape" v:layerMember="1" transform="translate(-1.35649E-11,-8.50399)">
+				<title>Лист.429</title>
+				<path d="M0 980.44 L1258.58 980.44" class="st4"/>
+			</g>
+			<g id="shape328-571" v:mID="328" v:groupContext="shape" v:layerMember="1" transform="translate(8.50395,-1.48978E-05)">
+				<title>Лист.328</title>
+				<desc>PA6</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA6</text>			</g>
+			<g id="shape353-574" v:mID="353" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-1.48978E-05)">
+				<title>Лист.353</title>
+				<desc>A6</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A6</text>			</g>
+			<g id="shape354-577" v:mID="354" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-1.48978E-05)">
+				<title>Лист.354</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape358-580" v:mID="358" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,-1.48978E-05)">
+				<title>Лист.358</title>
+				<desc>BKIN</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="7.87" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>BKIN</text>			</g>
+			<g id="shape366-583" v:mID="366" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-1.48978E-05)">
+				<title>Лист.366</title>
+				<desc>C1out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C1out</text>			</g>
+			<g id="shape368-586" v:mID="368" v:groupContext="shape" v:layerMember="1" transform="translate(756.85,-1.48978E-05)">
+				<title>Лист.368</title>
+				<desc>U1CK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="5.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1CK</text>			</g>
+			<g id="shape416-589" v:mID="416" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-1.48978E-05)">
+				<title>Лист.416</title>
+				<desc>DP</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="15.33" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>DP</text>			</g>
+			<g id="shape703-592" v:mID="703" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-1.48978E-05)">
+				<title>Лист.703</title>
+				<desc>OUT</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st46"/>
+				<text x="9.46" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>OUT</text>			</g>
+			<g id="shape710-595" v:mID="710" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,-1.48978E-05)">
+				<title>Лист.710</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+			<g id="shape716-598" v:mID="716" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,0)">
+				<title>Лист.716</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st41"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+		</g>
+		<g id="group721-601" transform="translate(487.559,-643.465)" v:mID="721" v:groupContext="group" v:layerMember="1">
+			<title>Лист.721</title>
+			<g id="shape430-602" v:mID="430" v:groupContext="shape" v:layerMember="1" transform="translate(-2.55795E-13,-8.50399)">
+				<title>Лист.430</title>
+				<path d="M0 980.44 L1258.58 980.44" class="st4"/>
+			</g>
+			<g id="shape317-605" v:mID="317" v:groupContext="shape" v:layerMember="1" transform="translate(8.50395,-2.99963E-05)">
+				<title>Лист.317</title>
+				<desc>PA5</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA5</text>			</g>
+			<g id="shape318-608" v:mID="318" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-2.99963E-05)">
+				<title>Лист.318</title>
+				<desc>A5</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A5</text>			</g>
+			<g id="shape322-611" v:mID="322" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,-2.99963E-05)">
+				<title>Лист.322</title>
+				<desc>ETR</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st27"/>
+				<text x="11.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ETR</text>			</g>
+			<g id="shape323-614" v:mID="323" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-2.99963E-05)">
+				<title>Лист.323</title>
+				<desc>SCK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="12.06" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCK</text>			</g>
+			<g id="shape324-617" v:mID="324" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-2.99963E-05)">
+				<title>Лист.324</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape327-620" v:mID="327" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-2.99963E-05)">
+				<title>Лист.327</title>
+				<desc>MCO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st15"/>
+				<text x="7.23" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MCO</text>			</g>
+			<g id="shape415-623" v:mID="415" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-2.99963E-05)">
+				<title>Лист.415</title>
+				<desc>G</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="19.83" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>G</text>			</g>
+			<g id="shape689-626" v:mID="689" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,0)">
+				<title>Лист.689</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+			<g id="shape711-629" v:mID="711" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,0)">
+				<title>Лист.711</title>
+				<desc>CH2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH2</text>			</g>
+		</g>
+		<g id="group722-632" transform="translate(487.559,-615.118)" v:mID="722" v:groupContext="group" v:layerMember="1">
+			<title>Лист.722</title>
+			<g id="shape156-633" v:mID="156" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1259.63,1952.39) rotate(180)">
+				<title>Лист.156</title>
+				<path d="M0 980.44 L1259.63 980.44" class="st4"/>
+			</g>
+			<g id="shape57-636" v:mID="57" v:groupContext="shape" v:layerMember="1" transform="translate(8.50394,-1.48978E-05)">
+				<title>Лист.57</title>
+				<desc>PA4</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA4</text>			</g>
+			<g id="shape89-639" v:mID="89" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-1.48978E-05)">
+				<title>Лист.89</title>
+				<desc>A4</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A4</text>			</g>
+			<g id="shape129-642" v:mID="129" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-1.48978E-05)">
+				<title>Лист.129</title>
+				<desc>NSS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="11.57" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>NSS</text>			</g>
+			<g id="shape130-645" v:mID="130" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,-1.48978E-05)">
+				<title>Лист.130</title>
+				<desc>U1CK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="5.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1CK</text>			</g>
+			<g id="shape131-648" v:mID="131" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-1.48978E-05)">
+				<title>Лист.131</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape193-651" v:mID="193" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,-1.48978E-05)">
+				<title>Лист.193</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape200-654" v:mID="200" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-1.48978E-05)">
+				<title>Лист.200</title>
+				<desc>OUT</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st46"/>
+				<text x="9.46" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>OUT</text>			</g>
+			<g id="shape197-657" v:mID="197" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,-1.48978E-05)">
+				<title>Лист.197</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st39"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+			<g id="shape414-660" v:mID="414" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-1.48978E-05)">
+				<title>Лист.414</title>
+				<desc>F</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="21.38" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>F</text>			</g>
+			<g id="shape686-663" v:mID="686" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,0)">
+				<title>Лист.686</title>
+				<desc>U2CK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2CK</text>			</g>
+			<g id="shape687-666" v:mID="687" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,0)">
+				<title>Лист.687</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape712-669" v:mID="712" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,-1.48978E-05)">
+				<title>Лист.712</title>
+				<desc>CH3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH3</text>			</g>
+		</g>
+		<g id="group723-672" transform="translate(487.559,-586.772)" v:mID="723" v:groupContext="group" v:layerMember="1">
+			<title>Лист.723</title>
+			<g id="shape149-673" v:mID="149" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1122.61,1952.39) rotate(180)">
+				<title>Лист.149</title>
+				<path d="M0 980.44 L1122.61 980.44" class="st4"/>
+			</g>
+			<g id="shape59-676" v:mID="59" v:groupContext="shape" v:layerMember="1" transform="translate(8.50392,-1.13687E-13)">
+				<title>Лист.59</title>
+				<desc>PA3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA3</text>			</g>
+			<g id="shape85-679" v:mID="85" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,0)">
+				<title>Лист.85</title>
+				<desc>C2in+</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="5.07" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C2in+</text>			</g>
+			<g id="shape88-682" v:mID="88" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,0)">
+				<title>Лист.88</title>
+				<desc>A3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A3</text>			</g>
+			<g id="shape122-685" v:mID="122" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,0)">
+				<title>Лист.122</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+			<g id="shape123-688" v:mID="123" v:groupContext="shape" v:layerMember="1" transform="translate(1028.98,0)">
+				<title>Лист.123</title>
+				<desc>SCL</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="12.96" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCL</text>			</g>
+			<g id="shape125-691" v:mID="125" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,0)">
+				<title>Лист.125</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape126-694" v:mID="126" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,0)">
+				<title>Лист.126</title>
+				<desc>U1RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1RX</text>			</g>
+			<g id="shape128-697" v:mID="128" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,0)">
+				<title>Лист.128</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape405-700" v:mID="405" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,0)">
+				<title>Лист.405</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape413-703" v:mID="413" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,0)">
+				<title>Лист.413</title>
+				<desc>E</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="21.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>E</text>			</g>
+			<g id="shape685-706" v:mID="685" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,0)">
+				<title>Лист.685</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+		</g>
+		<g id="group724-709" transform="translate(487.559,-507.402)" v:mID="724" v:groupContext="group" v:layerMember="1">
+			<title>Лист.724</title>
+			<g id="shape153-710" v:mID="153" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1122.56,1952.26) rotate(180)">
+				<title>Лист.153</title>
+				<path d="M0 980.44 L1122.56 980.44" class="st4"/>
+			</g>
+			<g id="shape52-713" v:mID="52" v:groupContext="shape" v:layerMember="1" transform="translate(8.50395,-1.00822E-05)">
+				<title>Лист.52</title>
+				<desc>PA2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA2</text>			</g>
+			<g id="shape76-716" v:mID="76" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-1.00822E-05)">
+				<title>Лист.76</title>
+				<desc>A2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A2</text>			</g>
+			<g id="shape78-719" v:mID="78" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,-1.00822E-05)">
+				<title>Лист.78</title>
+				<desc>C2in-</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="6.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C<tspan
+							class="st11" v:langID="1049">2</tspan>in-</text>			</g>
+			<g id="shape82-723" v:mID="82" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-1.00822E-05)">
+				<title>Лист.82</title>
+				<desc>C2out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C2out</text>			</g>
+			<g id="shape118-726" v:mID="118" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-1.00822E-05)">
+				<title>Лист.118</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape119-729" v:mID="119" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,-1.00822E-05)">
+				<title>Лист.119</title>
+				<desc>U1TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1TX</text>			</g>
+			<g id="shape120-732" v:mID="120" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,-1.00822E-05)">
+				<title>Лист.120</title>
+				<desc>SCK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="12.06" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCK</text>			</g>
+			<g id="shape121-735" v:mID="121" v:groupContext="shape" v:layerMember="1" transform="translate(1028.98,-1.00822E-05)">
+				<title>Лист.121</title>
+				<desc>SDA</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="10.7" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SDA</text>			</g>
+			<g id="shape412-738" v:mID="412" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-1.00822E-05)">
+				<title>Лист.412</title>
+				<desc>D</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="19.97" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>D</text>			</g>
+			<g id="shape684-741" v:mID="684" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,0)">
+				<title>Лист.684</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape713-744" v:mID="713" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,0)">
+				<title>Лист.713</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+		</g>
+		<g id="shape725-747" v:mID="725" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-506.544,952.014) rotate(-117.176)">
+			<title>Лист.725</title>
+			<path d="M0 980.44 L12.75 980.44" class="st4"/>
+		</g>
+		<g id="shape726-750" v:mID="726" v:groupContext="shape" v:layerMember="1"
+				transform="translate(445.717,1484.43) rotate(179.824)">
+			<title>Лист.726</title>
+			<path d="M0 980.44 L77.04 980.44" class="st4"/>
+		</g>
+		<g id="shape727-753" v:mID="727" v:groupContext="shape" v:layerMember="1"
+				transform="translate(251.997,-458.84) rotate(-13.9019) scale(-1,1)">
+			<title>Лист.727</title>
+			<path d="M0 980.44 L46.21 980.44" class="st4"/>
+		</g>
+		<g id="group728-756" transform="translate(487.559,-479.055)" v:mID="728" v:groupContext="group" v:layerMember="1">
+			<title>Лист.728</title>
+			<g id="shape154-757" v:mID="154" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1258.58,1952.39) rotate(180)">
+				<title>Лист.154</title>
+				<path d="M0 980.44 L1258.58 980.44" class="st4"/>
+			</g>
+			<g id="shape50-760" v:mID="50" v:groupContext="shape" v:layerMember="1" transform="translate(8.50392,2.27374E-13)">
+				<title>Лист.50</title>
+				<desc>PA1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA1</text>			</g>
+			<g id="shape75-763" v:mID="75" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,2.27374E-13)">
+				<title>Лист.75</title>
+				<desc>A1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A1</text>			</g>
+			<g id="shape79-766" v:mID="79" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,2.27374E-13)">
+				<title>Лист.79</title>
+				<desc>C1in+</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="5.07" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C1in+</text>			</g>
+			<g id="shape87-769" v:mID="87" v:groupContext="shape" v:layerMember="1" transform="translate(1233.07,-4.54747E-13)">
+				<title>Лист.87</title>
+				<desc>MCO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st15"/>
+				<text x="7.23" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MCO</text>			</g>
+			<g id="shape112-772" v:mID="112" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,2.27374E-13)">
+				<title>Лист.112</title>
+				<desc>U1RTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="1.83" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U<tspan
+							class="st11" v:langID="1049">1</tspan>RTS</text>			</g>
+			<g id="shape113-776" v:mID="113" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,2.27374E-13)">
+				<title>Лист.113</title>
+				<desc>SCK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="12.06" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCK</text>			</g>
+			<g id="shape114-779" v:mID="114" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,2.27374E-13)">
+				<title>Лист.114</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape115-782" v:mID="115" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,-4.54747E-13)">
+				<title>Лист.115</title>
+				<desc>CH4</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH4</text>			</g>
+			<g id="shape116-785" v:mID="116" v:groupContext="shape" v:layerMember="1" transform="translate(1165.04,-4.54747E-13)">
+				<title>Лист.116</title>
+				<desc>CH2N</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="4.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH2N</text>			</g>
+			<g id="shape117-788" v:mID="117" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,2.27374E-13)">
+				<title>Лист.117</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape410-791" v:mID="410" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,2.27374E-13)">
+				<title>Лист.410</title>
+				<desc>C</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="20.81" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C</text>			</g>
+			<g id="shape693-794" v:mID="693" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,2.27374E-13)">
+				<title>Лист.693</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+			<g id="shape696-797" v:mID="696" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,2.27374E-13)">
+				<title>Лист.696</title>
+				<desc>U2RTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="1.83" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RTS</text>			</g>
+		</g>
+		<g id="group729-800" transform="translate(487.559,-450.709)" v:mID="729" v:groupContext="group" v:layerMember="1">
+			<title>Лист.729</title>
+			<g id="shape315-801" v:mID="315" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1190.55,1952.39) rotate(180)">
+				<title>Лист.315</title>
+				<path d="M0 980.44 L1190.55 980.44" class="st4"/>
+			</g>
+			<g id="shape303-804" v:mID="303" v:groupContext="shape" v:layerMember="1" transform="translate(8.50396,-2.46558E-05)">
+				<title>Лист.303</title>
+				<desc>PA0</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.09" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA0</text>			</g>
+			<g id="shape304-807" v:mID="304" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,-2.46558E-05)">
+				<title>Лист.304</title>
+				<desc>A0</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A0</text>			</g>
+			<g id="shape305-810" v:mID="305" v:groupContext="shape" v:layerMember="1" transform="translate(76.5355,-2.46558E-05)">
+				<title>Лист.305</title>
+				<desc>C1in-</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="6.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C<tspan
+							class="st11" v:langID="1049">1</tspan>in-</text>			</g>
+			<g id="shape306-814" v:mID="306" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-2.46558E-05)">
+				<title>Лист.306</title>
+				<desc>SCK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="12.06" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCK</text>			</g>
+			<g id="shape307-817" v:mID="307" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,-2.46558E-05)">
+				<title>Лист.307</title>
+				<desc>U1CTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="2.02" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U<tspan
+							class="st11" v:langID="1049">1</tspan>CTS</text>			</g>
+			<g id="shape309-821" v:mID="309" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,-2.46558E-05)">
+				<title>Лист.309</title>
+				<desc>C1out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C1out</text>			</g>
+			<g id="shape311-824" v:mID="311" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,-2.46558E-05)">
+				<title>Лист.311</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape312-827" v:mID="312" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,-2.46558E-05)">
+				<title>Лист.312</title>
+				<desc>CH3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH3</text>			</g>
+			<g id="shape313-830" v:mID="313" v:groupContext="shape" v:layerMember="1" transform="translate(1165.04,-2.46558E-05)">
+				<title>Лист.313</title>
+				<desc>CH1N</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="4.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1N</text>			</g>
+			<g id="shape411-833" v:mID="411" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-5.03285E-05)">
+				<title>Лист.411</title>
+				<desc>B</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st28"/>
+				<text x="20.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>B</text>			</g>
+			<g id="shape691-836" v:mID="691" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,-2.46558E-05)">
+				<title>Лист.691</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape697-839" v:mID="697" v:groupContext="shape" v:layerMember="1" transform="translate(484.725,0)">
+				<title>Лист.697</title>
+				<desc>U2CTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="2.02" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2CTS</text>			</g>
+		</g>
+		<g id="shape730-842" v:mID="730" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-600.539,905.175) rotate(-110.556)">
+			<title>Лист.730</title>
+			<path d="M0 980.44 L72.66 980.44" class="st4"/>
+		</g>
+		<g id="group731-845" transform="translate(487.559,-399.685)" v:mID="731" v:groupContext="group" v:layerMember="1">
+			<title>Лист.731</title>
+			<g id="shape48-846" v:mID="48" v:groupContext="shape" v:layerMember="0"
+					transform="translate(647.579,1952.39) rotate(180)">
+				<title>Лист.48</title>
+				<path d="M0 980.44 L647.58 980.44" class="st4"/>
+			</g>
+			<g id="shape53-849" v:mID="53" v:groupContext="shape" v:layerMember="1" transform="translate(8.50395,-4.63614E-05)">
+				<title>Лист.53</title>
+				<desc>PF2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="12.17" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PF2</text>			</g>
+			<g id="shape80-852" v:mID="80" v:groupContext="shape" v:layerMember="1" transform="translate(620.787,-4.63614E-05)">
+				<title>Лист.80</title>
+				<desc>MCO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st15"/>
+				<text x="7.23" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MCO</text>			</g>
+			<g id="shape81-855" v:mID="81" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,-4.63614E-05)">
+				<title>Лист.81</title>
+				<desc>NRST</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st30"/>
+				<text x="6.37" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>NRST</text>			</g>
+			<g id="shape406-858" v:mID="406" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,-4.63614E-05)">
+				<title>Лист.406</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape694-861" v:mID="694" v:groupContext="shape" v:layerMember="1" transform="translate(484.725,0)">
+				<title>Лист.694</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+		</g>
+		<g id="group732-864" transform="translate(487.559,-371.339)" v:mID="732" v:groupContext="group" v:layerMember="1">
+			<title>Лист.732</title>
+			<g id="shape565-865" v:mID="565" v:groupContext="shape" v:layerMember="0"
+					transform="translate(1122.63,1952.39) rotate(180)">
+				<title>Лист.565</title>
+				<path d="M0 980.44 L1122.63 980.44" class="st4"/>
+			</g>
+			<g id="shape566-868" v:mID="566" v:groupContext="shape" v:layerMember="1" transform="translate(8.50394,0)">
+				<title>Лист.566</title>
+				<desc>PF1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="12.17" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PF1</text>			</g>
+			<g id="shape567-871" v:mID="567" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,0)">
+				<title>Лист.567</title>
+				<desc>OSC2</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st47"/>
+				<text x="6.29" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>OSC2</text>			</g>
+			<g id="shape568-874" v:mID="568" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,0)">
+				<title>Лист.568</title>
+				<desc>MISO</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MISO</text>			</g>
+			<g id="shape570-877" v:mID="570" v:groupContext="shape" v:layerMember="1" transform="translate(756.85,0)">
+				<title>Лист.570</title>
+				<desc>U1TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1TX</text>			</g>
+			<g id="shape572-880" v:mID="572" v:groupContext="shape" v:layerMember="1" transform="translate(892.913,0)">
+				<title>Лист.572</title>
+				<desc>NSS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="11.57" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>NSS</text>			</g>
+			<g id="shape573-883" v:mID="573" v:groupContext="shape" v:layerMember="1" transform="translate(1028.98,0)">
+				<title>Лист.573</title>
+				<desc>SCL</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="12.96" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCL</text>			</g>
+			<g id="shape679-886" v:mID="679" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,0)">
+				<title>Лист.679</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape692-889" v:mID="692" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,0)">
+				<title>Лист.692</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+			<g id="shape714-892" v:mID="714" v:groupContext="shape" v:layerMember="1" transform="translate(1097.01,0)">
+				<title>Лист.714</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st39"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+		</g>
+		<g id="group733-895" transform="translate(487.559,-422.362)" v:mID="733" v:groupContext="group" v:layerMember="1">
+			<title>Лист.733</title>
+			<g id="shape585-896" v:mID="585" v:groupContext="shape" v:layerMember="1"
+					transform="translate(1054.49,1952.39) rotate(180)">
+				<title>Лист.585</title>
+				<path d="M0 980.44 L1054.49 980.44" class="st4"/>
+			</g>
+			<g id="shape587-899" v:mID="587" v:groupContext="shape" v:layerMember="1" transform="translate(8.50394,0)">
+				<title>Лист.587</title>
+				<desc>PF0</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="12.17" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PF0</text>			</g>
+			<g id="shape588-902" v:mID="588" v:groupContext="shape" v:layerMember="1" transform="translate(76.5354,0)">
+				<title>Лист.588</title>
+				<desc>OSC1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st47"/>
+				<text x="6.29" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>OSC1</text>			</g>
+			<g id="shape590-905" v:mID="590" v:groupContext="shape" v:layerMember="1" transform="translate(416.693,0)">
+				<title>Лист.590</title>
+				<desc>SCK</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st20"/>
+				<text x="12.06" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SCK</text>			</g>
+			<g id="shape592-908" v:mID="592" v:groupContext="shape" v:layerMember="1" transform="translate(756.85,0)">
+				<title>Лист.592</title>
+				<desc>U1RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U1RX</text>			</g>
+			<g id="shape594-911" v:mID="594" v:groupContext="shape" v:layerMember="1" transform="translate(1028.98,0)">
+				<title>Лист.594</title>
+				<desc>SDA</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="10.7" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SDA</text>			</g>
+			<g id="shape690-914" v:mID="690" v:groupContext="shape" v:layerMember="1" transform="translate(824.882,0)">
+				<title>Лист.690</title>
+				<desc>U2TX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="6.12" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2TX</text>			</g>
+			<g id="shape695-917" v:mID="695" v:groupContext="shape" v:layerMember="1" transform="translate(484.724,-1.6669E-05)">
+				<title>Лист.695</title>
+				<desc>U2RX</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="5.62" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RX</text>			</g>
+			<g id="shape708-920" v:mID="708" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,0)">
+				<title>Лист.708</title>
+				<desc>CH1</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st39"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>			</g>
+		</g>
+		<g id="group734-923" transform="translate(487.559,-291.968)" v:mID="734" v:groupContext="group" v:layerMember="1">
+			<title>Лист.734</title>
+			<g id="shape650-924" v:mID="650" v:groupContext="shape" v:layerMember="1" transform="translate(-3.19744E-13,-8.50391)">
+				<title>Лист.650</title>
+				<path d="M0 980.44 L714.33 980.44" class="st4"/>
+			</g>
+			<g id="shape651-927" v:mID="651" v:groupContext="shape" v:layerMember="1" transform="translate(8.50393,-4.51568E-06)">
+				<title>Лист.651</title>
+				<desc>PA12</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="6.53" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PA12</text>			</g>
+			<g id="shape652-930" v:mID="652" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,-4.51568E-06)">
+				<title>Лист.652</title>
+				<desc>MOSI</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="5.59" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>MOSI</text>			</g>
+			<g id="shape653-933" v:mID="653" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,0)">
+				<title>Лист.653</title>
+				<desc>U1RTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st10"/>
+				<text x="1.83" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U<tspan
+							class="st11" v:langID="1049">1</tspan>RTS</text>			</g>
+			<g id="shape654-937" v:mID="654" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,0)">
+				<title>Лист.654</title>
+				<desc>ETR</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="11.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>ETR</text>			</g>
+			<g id="shape656-940" v:mID="656" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,0)">
+				<title>Лист.656</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+			<g id="shape657-943" v:mID="657" v:groupContext="shape" v:layerMember="1" transform="translate(620.787,0)">
+				<title>Лист.657</title>
+				<desc>SDA</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st12"/>
+				<text x="10.7" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>SDA</text>			</g>
+			<g id="shape658-946" v:mID="658" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,0)">
+				<title>Лист.658</title>
+				<desc>C2out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C2out</text>			</g>
+			<g id="shape698-949" v:mID="698" v:groupContext="shape" v:layerMember="1" transform="translate(484.725,0)">
+				<title>Лист.698</title>
+				<desc>U2RTS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st36"/>
+				<text x="1.83" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>U2RTS</text>			</g>
+		</g>
+		<g id="shape735-952" v:mID="735" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-492.886,572.256) rotate(-90)">
+			<title>Лист.735</title>
+			<path d="M0 980.44 L22.68 980.44" class="st4"/>
+		</g>
+		<g id="shape736-955" v:mID="736" v:groupContext="shape" v:layerMember="1"
+				transform="translate(-492.886,623.28) rotate(-90)">
+			<title>Лист.736</title>
+			<path d="M0 980.44 L22.68 980.44" class="st4"/>
+		</g>
+		<g id="shape737-958" v:mID="737" v:groupContext="shape" v:layerMember="1"
+				transform="translate(487.559,1541.36) rotate(180)">
+			<title>Лист.737</title>
+			<path d="M0 980.44 L170.08 980.44" class="st4"/>
+		</g>
+		<g id="shape738-961" v:mID="738" v:groupContext="shape" v:layerMember="1"
+				transform="translate(487.559,1592.39) rotate(180)">
+			<title>Лист.738</title>
+			<path d="M0 980.44 L189.92 980.44" class="st4"/>
+		</g>
+		<g id="group741-964" transform="translate(487.559,-728.504)" v:mID="741" v:groupContext="group" v:layerMember="1">
+			<title>Лист.741</title>
+			<g id="shape742-965" v:mID="742" v:groupContext="shape" v:layerMember="1" transform="translate(-1.27898E-13,-8.50392)">
+				<title>Лист.742</title>
+				<path d="M0 980.44 L714.33 980.44" class="st4"/>
+			</g>
+			<g id="shape743-968" v:mID="743" v:groupContext="shape" v:layerMember="1" transform="translate(8.50397,0)">
+				<title>Лист.743</title>
+				<desc>PB0</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31
+							 L53.25 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57
+							 L-2.22 979.31 Z" class="st19"/>
+				<text x="11.41" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PB0</text>			</g>
+			<g id="shape744-971" v:mID="744" v:groupContext="shape" v:layerMember="1" transform="translate(688.819,0)">
+				<title>Лист.744</title>
+				<desc>C1out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+				<text x="3.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C1out</text>			</g>
+			<g id="shape745-974" v:mID="745" v:groupContext="shape" v:layerMember="1" transform="translate(144.567,0)">
+				<title>Лист.745</title>
+				<desc>A8</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+				<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A8</text>			</g>
+			<g id="shape746-977" v:mID="746" v:groupContext="shape" v:layerMember="1" transform="translate(212.598,0)">
+				<title>Лист.746</title>
+				<desc>NSS</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st13"/>
+				<text x="11.57" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>NSS</text>			</g>
+			<g id="shape747-980" v:mID="747" v:groupContext="shape" v:layerMember="1" transform="translate(280.63,0)">
+				<title>Лист.747</title>
+				<desc>CH3</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+				<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH3</text>			</g>
+			<g id="shape748-983" v:mID="748" v:groupContext="shape" v:layerMember="1" transform="translate(348.661,0)">
+				<title>Лист.748</title>
+				<desc>CH2N</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+				<text x="4.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH2N</text>			</g>
+			<g id="shape749-986" v:mID="749" v:groupContext="shape" v:layerMember="1" transform="translate(552.756,0)">
+				<title>Лист.749</title>
+				<desc>EV-out</desc>
+				<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+				<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+				<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+							 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818
+							 -67.33 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+				<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>			</g>
+		</g>
+		<g id="shape751-989" v:mID="751" v:groupContext="shape" v:layerMember="1" transform="translate(487.559,-765.354)">
+			<title>Лист.751</title>
+			<path d="M0 980.44 L714.33 980.44" class="st4"/>
+		</g>
+		<g id="shape752-992" v:mID="752" v:groupContext="shape" v:layerMember="1" transform="translate(496.063,-756.85)">
+			<title>Лист.752</title>
+			<desc>PB1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-2.22 979.31 A1.40183 1.0318 -29.7 0 0 -1.29 980.44 L47.18 980.44 A1.40183 1.0318 -29.7 0 0 48.8 979.31 L53.25
+						 964.57 A1.40183 1.0318 -29.7 0 0 52.31 963.44 L3.84 963.44 A1.40183 1.0318 -29.7 0 0 2.22 964.57 L-2.22
+						 979.31 Z" class="st19"/>
+			<text x="11.41" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>PB1</text>		</g>
+		<g id="shape753-995" v:mID="753" v:groupContext="shape" v:layerMember="1" transform="translate(632.126,-756.85)">
+			<title>Лист.753</title>
+			<desc>A9</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st14"/>
+			<text x="15.74" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>A9</text>		</g>
+		<g id="shape756-998" v:mID="756" v:groupContext="shape" v:layerMember="1" transform="translate(836.22,-756.85)">
+			<title>Лист.756</title>
+			<desc>CH3N</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st16"/>
+			<text x="4.84" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH3N</text>		</g>
+		<g id="shape757-1001" v:mID="757" v:groupContext="shape" v:layerMember="1" transform="translate(1176.38,-756.85)">
+			<title>Лист.757</title>
+			<desc>EV-out</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st17"/>
+			<text x="0.99" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>EV-out</text>		</g>
+		<g id="shape758-1004" v:mID="758" v:groupContext="shape" v:layerMember="1" transform="translate(564.094,-756.85)">
+			<title>Лист.758</title>
+			<desc>C1in-</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st18"/>
+			<text x="6.8" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>C<tspan class="st11"
+						v:langID="1049">1</tspan>in-</text>		</g>
+		<g id="shape759-1008" v:mID="759" v:groupContext="shape" v:layerMember="1" transform="translate(700.157,-756.85)">
+			<title>Лист.759</title>
+			<desc>CH1</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st39"/>
+			<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH1</text>		</g>
+		<g id="shape760-1011" v:mID="760" v:groupContext="shape" v:layerMember="1" transform="translate(768.189,-756.85)">
+			<title>Лист.760</title>
+			<desc>CH4</desc>
+			<v:textBlock v:margins="rect(0,0,0,0)" v:tabSpace="42.5197"/>
+			<v:textRect cx="25.5118" cy="971.941" width="51.03" height="17.0079"/>
+			<path d="M-1.48 979.31 a1.18052 0.816818 -67.33 0 0 0.622531 1.13386 L48.46 980.44 a1.18052 0.816818 -67.33 0 0 1.07826
+						 -1.13386 L52.5 964.57 a1.18052 0.816818 -67.33 0 0 -0.622531 -1.13386 L2.56 963.44 a1.18052 0.816818 -67.33
+						 0 0 -1.07826 1.13386 L-1.48 979.31 Z" class="st37"/>
+			<text x="10.64" y="977.34" class="st8" v:langID="1033"><v:paragraph v:horizAlign="1"/><v:tabList/>CH4</text>		</g>
+	</g>
+</svg>

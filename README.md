@@ -18,6 +18,10 @@ Even the conclusions of modules that are incomplete in functionality.
 
 ![PY32F003L24D6](./PinOut/PY32F003L24D6_dfn8.svg)
 
+![PY32F003L18S6](./PinOut/PY32F003L18S6_sop8.svg)
+
+![PY32F003W16S6](./PinOut/PY32F003W16S6_sop16.svg)
+
 ![PY32F003F1xP6](./PinOut/PY32F003F1xP6_tssop20.svg)
 
 ### -- PY32F030 --
