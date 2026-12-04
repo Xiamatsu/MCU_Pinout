@@ -4,6 +4,8 @@ For PY32F002A,F003,F030.<br>
 All possible combinations of alternative functions are derived.<br>
 Even the conclusions of modules that are incomplete in functionality.
 
+// Add  CW32L010, N32G430
+
 ### -- PY32F002A --
 
 ![PY32F002AL15S6](./PinOut/PY32F002AL15S6_sop8.svg)
